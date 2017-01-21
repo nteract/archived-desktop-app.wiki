@@ -25,3 +25,7 @@ As an example, this is an experimental prototype using Hydrogen and IJulia:
 Note the live values in the right column of the variable completions.
 
 This work has been started in the past in [jupyter/jupyter_client#51](https://github.com/jupyter/jupyter_client/issues/51).
+
+## Sidecar
+
+Bring in the nteract React components to rebuild [sidecar](https://github.com/nteract/sidecar).
