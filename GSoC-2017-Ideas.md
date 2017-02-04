@@ -42,7 +42,7 @@ From the Web Accessibility initiative website:
 - natural information such as text, images, and sounds
 - code or markup that defines structure, presentation, etc.
 
-Currently, there exists no notebook platform that satisfies the standards set by WCAG 2.0. This means that potential users who use tools including but not limited to screen-readers, magnifying tools, dictation devices and more are left without a platform that they can interact with with reliably.
+Currently, nteract does not satisfy all the standards set by WCAG 2.0. This means that potential users who use tools including but not limited to screen-readers, magnifying tools, dictation devices and more are left unable to interact with nteract reliably. 
 
 In order to satisfy the WCAG standards, nteract is looking for a student to go through the criteria set by the WCAG website and create a project proposal to enhance nteract's accessibility. This proposal should focus on iteratively making fixes towards an eventual conformance to the four criterion outlined in the [quick reference](https://www.w3.org/WAI/WCAG20/quickref/).
 
