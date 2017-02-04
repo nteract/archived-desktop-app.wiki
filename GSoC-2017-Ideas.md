@@ -29,3 +29,30 @@ This work has been started in the past in [jupyter/jupyter_client#51](https://gi
 ## Sidecar
 
 Bring in the nteract React components to rebuild [sidecar](https://github.com/nteract/sidecar).
+
+## WCAG Accessibility for nteract
+
+nteract was created with the mission statement:
+>The nteract organization explores what is possible (and impossible) in interactive computing experiences. We investigate cutting edge technology to build small components that others can combine to create the next big thing. nteract is all about learning together and learning from each other.
+
+
+From the Web Accessibility initiative website: 
+>The Web Content Accessibility Guidelines (WCAG) documents explain how to make web content more accessible to people with disabilities. Web "content" generally refers to the information in a web page or web application, including:
+
+- natural information such as text, images, and sounds
+- code or markup that defines structure, presentation, etc.
+
+Currently, there exists no notebook platform that satisfies the standards set by WCAG 2.0. This means that potential users who use tools including but not limited to screen-readers, magnifying tools, dictation devices and more are left without a platform that they can interact with with reliably.
+
+In order to satisfy the WCAG standards, nteract is looking for a student to go through the criteria set by the WCAG website and create a project proposal to enhance nteract's accessibility. This proposal should focus on iteratively making fixes towards an eventual conformance to the four criterion outlined in the [quick reference](https://www.w3.org/WAI/WCAG20/quickref/).
+
+In order to be deemed accessible, nteract must be:
+- Perceivable
+- Operable
+- Understandable
+- Robust 
+
+Absolute mastery and/or comprehensive knowledge of the WCAG standard is not expected from the proposal. A proposal for this project should contain a nearly complete checklist of nteract's features to be tested and a clear demonstration of the WCAG details that must be holistically understood during the Summer coding period. 
+
+In addition to a written proposal, an applicant must create a realistic and thorough timeline for how accessibility-related shortcomings will be discovered and their corresponding fixes will be made. The timeline should  contain a realistic amount of time allotted for research into the small details of the various accessibility criteria, weekly blogging about work and research being done, and actual coding. This may also involve time dedicated to learning react, electron, and details of the Jupyter notebook.
+
