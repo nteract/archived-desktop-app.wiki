@@ -34,10 +34,7 @@ The following nteract members have expressed interest in mentoring for GSoC:
 
 # Am I experienced enough?
 
-The answer is generally: **Yes**. The nteract Summer of Code team values creativity, intelligence and enthusiasm above specific knowledge of the libraries or project domain areas. We value hard work and positive attitude over anything else. 
 The range of available projects should suit people with different backgrounds, both with and without prior knowledge of Jupyter and our tech stack.
-
-We also value general software design or development experience above specific library or API knowledge. It is absolutely OK if you have never worked with Javascript, React, or other parts of our tech stack before. Just make sure to let us know in your application.
 
 # Our Expectations from Students
 
