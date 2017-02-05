@@ -34,7 +34,7 @@ The following nteract members have expressed interest in mentoring for GSoC:
 
 # Am I experienced enough?
 
-The range of available projects should suit people with different backgrounds, both with and without prior knowledge of Jupyter and our tech stack.
+Yes, the range of available projects should suit people with different backgrounds, both with and without prior knowledge of Jupyter and our tech stack.
 
 # Our Expectations from Students
 
