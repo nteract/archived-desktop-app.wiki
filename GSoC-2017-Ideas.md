@@ -1,3 +1,7 @@
+# Project Ideas
+## Important Note:
+This list is not exhaustive, if you have an idea for a project not listed here, tell us! We can work with you to create a proposal.
+
 ## Improved Completion
 
 Summary: We want Jupyter frontends (notebooks, IDE plugins, etc.) to have richer autocomplete information.
