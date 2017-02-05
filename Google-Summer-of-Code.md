@@ -25,8 +25,6 @@ You are more than welcome to contact us before submitting your application, we w
 
 # Who are we?
 
-The MDAnalysis development team is friendly, cooperative and relatively informal. We consist of people from a wide range of backgrounds, including students, PhD-candidates, professors and researchers actively using this software.
-We will take your work with respect and appreciate the time that you will spend on MDAnalysis since it will help us in both our own and our community's research projects.
 
 ## Available mentors
 
