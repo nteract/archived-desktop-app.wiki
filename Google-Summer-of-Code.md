@@ -20,7 +20,7 @@ You are more than welcome to contact us before submitting your application, we w
 
 # Project Ideas
 
-[Project Ideas](https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2017-Project-Ideas)
+[Project Ideas](https://github.com/nteract/nteract/wiki/GSoC-2017-Ideas)
 
 
 # Who are we?
