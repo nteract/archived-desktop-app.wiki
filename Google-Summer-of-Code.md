@@ -70,9 +70,9 @@ Overall, your application should make us believe that you are capable of complet
 
 We require that all of our students have at least one commit in our `master` branch before the end of the summer. The best way to achieve this is to divide your project into small self contained subprojects and plan to merge at least one of them around midterm. 
 
-During your summer you'll encounter bugs in nteract or find code that can be refactored to help you implement your ideas. By fixing them quickly and making a pull request, you are helping the project move forward, even if it might not be directly related to your project proposal. This is all part of the learning process however, and will inevitably make you more knowledgable of the codebase, and certainly more able to work more knowledgeably on your particular project area.
+During your summer you'll encounter bugs in nteract or find code that can be refactored to help you implement your ideas. By fixing them quickly and making a pull request, you are helping the project move forward, even if it might not be directly related to your project proposal. This is all part of the learning process and will inevitably make you more knowledgable of the codebase as a whole.
 
-The nature of work in nteract is to follow a merge-first strategy, so making contributions early and often shouldn't be an issue. 
+The philosophy of nteract is to follow a merge-first strategy, so making contributions early and often shouldn't be an issue. 
 
 ### Your application should include answers to the following questions.
 
