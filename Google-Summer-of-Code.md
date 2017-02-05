@@ -16,7 +16,7 @@ Eligibility requirements are described in the [GSoC FAQ](https://developers.goog
 * You must reside in a country that is not currently embargoed by the United States. See [Program Rules](https://developers.google.com/open-source/gsoc/rules) for more information.
 
 # How to Contact Nteract
-You are more than welcome to contact us before submitting your application, we will be happy to advise you on most aspects of the process. Join our [slack](https://slackin-nteract.now.sh) and talk to us!
+Please contact us before submitting your application to Google. Join our [slack](https://slackin-nteract.now.sh) and talk to us during the application process!
 
 # Project Ideas
 
@@ -68,9 +68,9 @@ Overall, your application should make us believe that you are capable of complet
 
 ### Dividing your project
 
-We require that all of our students have at least one commit in our `master` branch before the end of the summer. The best way to achieve this is to divide your project into small self contained subprojects and plan to merge at least one of them around midterm. 
+We expect that all of our students have at least one commit in our `master` branch before the end of the coding period. By designing the project to be composed of smaller, self-contained subprojects, this requirement will be satisfied without much friction.
 
-During your summer you'll encounter bugs in nteract or find code that can be refactored to help you implement your ideas. By fixing them quickly and making a pull request, you are helping the project move forward, even if it might not be directly related to your project proposal. This is all part of the learning process and will inevitably make you more knowledgable of the codebase as a whole.
+During your summer you will encounter bugs in nteract or find code that can be refactored to help you implement your ideas. By fixing them and making a pull request, you are helping the project move forward even if it might not be directly related to your project proposal. These bug fixes are a part of the learning process and will inevitably make you more knowledgable of the nteract codebase as a whole.
 
 The philosophy of nteract is to follow a merge-first strategy, so making contributions early and often shouldn't be an issue. 
 
@@ -83,6 +83,6 @@ The philosophy of nteract is to follow a merge-first strategy, so making contrib
 
 ## How to estimate time needed for development
 
-To get a feeling for the code and get some experience with our code you can go and tackle some of our easy bugs. Look at the code that you want to change, check if it follows our coding guidelines. Do some research on the packages and ecosystem around the work you want to do. Take a pen and paper and draw out what you want to work on. The more exhaustive your research is and the better you plan ahead the easier it will be to judge how long a given task will take. Work almost inevitably takes longer than one would expect, so always plan on being conservative in making time estimates.
+To get a feeling for the code and get some experience with our code you can go and tackle some of our new-contributor-friendly issues. Do some research on the packages and ecosystem around the work you want to do. Take a pen and paper and draw out what you want to work on. Keep all of these thoughts in a notebook, it will come in handy! The more exhaustive your research is and the better you plan ahead, the easier it will be to judge how long a given task will take. Work almost inevitably takes longer than one would expect so always plan on being conservative in making time estimates.
 
 _This page is adapted from the wonderful folks at [MDAnalysis](github.com/mdanalysis/mdanalysis)_
