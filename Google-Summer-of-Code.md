@@ -16,7 +16,7 @@ Eligibility requirements are described in the [GSoC FAQ](https://developers.goog
 * You must reside in a country that is not currently embargoed by the United States. See [Program Rules](https://developers.google.com/open-source/gsoc/rules) for more information.
 
 # How to Contact Nteract
-You are more than welcome to contact us before submitting your application, we will be happy to advise you on most aspects of the process. Join our slack and talk to us!
+You are more than welcome to contact us before submitting your application, we will be happy to advise you on most aspects of the process. Join our [slack](https://slackin-nteract.now.sh) and talk to us!
 
 # Project Ideas
 
@@ -34,7 +34,7 @@ The following nteract members have expressed interest in mentoring for GSoC:
 
 # Am I experienced enough?
 
-Yes, the range of available projects should suit people with different backgrounds, both with and without prior knowledge of Jupyter and our tech stack.
+Yes, the range of available projects should suit people with different backgrounds, both with and without prior knowledge of Jupyter notebooks and our tech stack.
 
 # Our Expectations from Students
 
@@ -43,7 +43,7 @@ Yes, the range of available projects should suit people with different backgroun
 - Write a short report for us once a week
 - Commit early and commit often! Push to github so that we can see and review your work.
 - Actively work on our project timeline and communicate with us during the community bonding period
-- Communicate every working day with your mentor. Just say "Hello" if you like. It can be via slack, email, skype, github comments, phone, etc.
+- Communicate every working day with your mentor. Just say "Hello" if you like. It can be via [slack](https://slackin-nteract.now.sh), email, skype, github comments, phone, etc.
 - If there is a reason why you can't work or can't contact us on a regular basis please make us aware of this.
 - If you don't communicate with us regularly we will have to fail you.
 
