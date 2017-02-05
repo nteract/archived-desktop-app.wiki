@@ -85,4 +85,4 @@ The nature of work in nteract is to follow a merge-first strategy, so making con
 
 To get a feeling for the code and get some experience with our code you can go and tackle some of our easy bugs. Look at the code that you want to change, check if it follows our coding guidelines. Do some research on the packages and ecosystem around the work you want to do. Take a pen and paper and draw out what you want to work on. The more exhaustive your research is and the better you plan ahead the easier it will be to judge how long a given task will take. Work almost inevitably takes longer than one would expect, so always plan on being conservative in making time estimates.
 
-This page is adapted from the wonderful folks at [MDAnalysis](github.com/mdanalysis/mdanalysis)
+_This page is adapted from the wonderful folks at [MDAnalysis](github.com/mdanalysis/mdanalysis)_
