@@ -30,8 +30,6 @@ Note the live values in the right column of the variable completions.
 
 This work has been started in the past in [jupyter/jupyter_client#51](https://github.com/jupyter/jupyter_client/issues/51).
 
-## Sidecar
-
 ## External Displays
 
 ### Sidecar 
