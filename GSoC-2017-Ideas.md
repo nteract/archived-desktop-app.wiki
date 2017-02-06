@@ -33,7 +33,7 @@ This work has been started in the past in [jupyter/jupyter_client#51](https://gi
 ## External Displays
 
 ### Sidecar 
-Ipython is an interactive [Read-Eval-Print Loop](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop), it helps a user save, execute, and display the results of computer code. The way in which the frontend interface responsible for user input communicates with the backend responsible for interpreting the language the user is coding in was engineered to be independent of Python or any other language. As a core technology underlying Project Jupyter, the messaging specifications are thoroughly documented and maintained http://jupyter-client.readthedocs.io/en/latest/messaging.html by Jupyter developers.
+Ipython is an interactive [Read-Eval-Print Loop](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop), it helps a user save, execute, and display the results of computer code. The method in which the IPython reads user input, and communicates to the backend responsible for evaluation of code is independent of Python. As a core technology underlying Project Jupyter, the messaging specifications are thoroughly documented and maintained http://jupyter-client.readthedocs.io/en/latest/messaging.html by Jupyter developers. 
 
 Data provided for display should have a [mimetype](https://en.wikipedia.org/wiki/Media_type); these mimetypes determine how data is displayed. Charts, tables, or other mimetypes of data would normally be sent to the output area in the Jupyter notebook.
 
