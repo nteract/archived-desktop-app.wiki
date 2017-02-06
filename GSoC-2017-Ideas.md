@@ -32,8 +32,25 @@ This work has been started in the past in [jupyter/jupyter_client#51](https://gi
 
 ## Sidecar
 
-Bring in the nteract React components to rebuild [sidecar](https://github.com/nteract/sidecar).
+## External Displays
 
+### Sidecar 
+Ipython is an interactive [Read-Eval-Print Loop](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop), it helps a user save, execute, and display the results of computer code. The way in which the frontend interface responsible for user input communicates with the backend responsible for interpreting the language the user is coding in was engineered to be independent of Python or any other language. As a core technology underlying Project Jupyter, the messaging specifications are thoroughly documented and maintained http://jupyter-client.readthedocs.io/en/latest/messaging.html by Jupyter developers.
+
+Data provided for display should have a [mimetype](https://en.wikipedia.org/wiki/Media_type); these mimetypes determine how data is displayed. Charts, tables, or other mimetypes of data would normally be sent to the output area in the Jupyter notebook.
+
+Some time ago team members at nteract built a tool merging the interactive REPL elements of IPython with an electron browser window --- similar to the browser windows that display nteract --- designated for rendering data.  The tool, named Sidecar, should be rewritten to work with advancements that have been made in the [jupyter messaging specification](http://jupyter-client.readthedocs.io/en/latest/messaging.html) and other relevant packages. 
+
+Sidecar relies on [jmp](github.com/n-riesco/jmp) and [zeromq](https://github.com/zeromq/zeromq.js) for communication with the Jupyter kernel being interacted with on the command line. As part of this project, the applicant would write a proposal for recreating Sidecar from scratch, using nteract's more recently maintained packages, including[enchannel-zmq-backend](github.com/nteract/enchannel-zmq-backend), and [react-jupyter-display-area](https://github.com/nteract/react-jupyter-display-area). 
+
+This part of the project is expected to take a month or longer, and it will be expected that the student learns the details for how a frontend and Jupyter kernels communicate. Upon completion of this portion of the project, work should be done to facilitate similar functionality in the nteract app. 
+
+### Browser Window Display Area for Individual Cell Output
+Similar to sidecar, it would be desirable to have the ability to send the output of a cell to a remote browser window separate from the window rendering the initial notebook document itself. For users with multiple monitors, they could then have one monitor containing the dedicated display area, and another with the actual notebook itself. 
+
+A relatively new feature to the messaging specification is the update_display message that can be used to update a display as long as it is given an id. This communication work can be done to pass the result of a cell execution to a remote display window. 
+
+This part of the project is meant to take approximately the second half of the summer. Relevant info for learning how to implement this feature can be found here: https://github.com/nteract/nteract/pull/1162
 ## WCAG Accessibility for nteract
 
 nteract was created with the mission statement:
