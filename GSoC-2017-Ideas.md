@@ -1,6 +1,15 @@
 # Project Ideas
-## Important Note:
-This list is not exhaustive, if you have an idea for a project not listed here, tell us! We can work with you to create a proposal.
+
+**Important Note:**
+
+**This project list is not exhaustive. If you have an idea for a project not listed here, please tell us! We can work with you to create a proposal.**
+
+Suggested projects, include:
+- [Improved Completion](#improved-completion)
+- [External Displays](#external-displays)
+- [WCAG Accessibility for nteract](#wcag-accessibility-for-nteract)
+
+---
 
 ## Improved Completion
 
@@ -30,6 +39,8 @@ Note the live values in the right column of the variable completions.
 
 This work has been started in the past in [jupyter/jupyter_client#51](https://github.com/jupyter/jupyter_client/issues/51).
 
+---
+
 ## External Displays
 
 ### Sidecar 
@@ -50,6 +61,7 @@ A relatively new feature to the messaging specification is the `update_display` 
 
 This part of the project is meant to take approximately the second half of the summer coding period. A project proposal should contain relevant information for how to create the UI for creating a separate display window. Relevant info for learning how to implement this feature can be found here: https://github.com/nteract/nteract/pull/1162 and in the Electron API.
 
+---
 
 ## WCAG Accessibility for nteract
 
