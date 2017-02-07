@@ -39,7 +39,7 @@ One common result of the evaluation of code by a Jupyter kernel is the display o
 
 Some time ago team members at nteract built a tool merging the interactive REPL elements of IPython with an electron browser window --- similar to the browser windows that display nteract --- designated for rendering data. The tool, named Sidecar, should be rewritten to work with advancements that have been made in the [jupyter messaging specification](http://jupyter-client.readthedocs.io/en/latest/messaging.html) and other relevant packages. 
 
-Sidecar relies on [jmp](github.com/n-riesco/jmp) and [zeromq](https://github.com/zeromq/zeromq.js) for communication with the Jupyter kernel being interacted with on the command line by a jupyter-kernel. As part of this project, the applicant would write a proposal for recreating Sidecar from scratch. This work should use nteract's more recently maintained packages including [enchannel-zmq-backend](github.com/nteract/enchannel-zmq-backend) and [react-jupyter-display-area](https://github.com/nteract/react-jupyter-display-area). 
+Sidecar relies on [jmp](github.com/n-riesco/jmp) and [zeromq](https://github.com/zeromq/zeromq.js) for communication with the Jupyter kernel being interacted with via a command-line-based REPL. As part of this project, the applicant would rewrite Sidecar from scratch. This work should use nteract's more recently maintained packages including [enchannel-zmq-backend](github.com/nteract/enchannel-zmq-backend) and [react-jupyter-display-area](https://github.com/nteract/react-jupyter-display-area). 
 
 This part of the project is expected to take a month or longer, and it will be expected that the student learns and blogs on the details for how a frontend and Jupyter kernels communicate. Upon completion of this portion of the project, work should be done to facilitate similar functionality in the nteract app. 
 
@@ -73,7 +73,9 @@ In order to be deemed accessible, nteract must be:
 - Understandable
 - Robust 
 
-Absolute mastery and/or comprehensive knowledge of the WCAG standard is not expected from the proposal. A proposal for this project should contain a nearly complete checklist of nteract's features to be tested and a clear demonstration of the WCAG details that must be holistically understood during the Summer coding period. 
+Absolute mastery and/or comprehensive knowledge of the WCAG standard is not expected from the proposal. The most pressing issues are likely making nteract accesible to the visually impaired by ensuring the efficacy of screenreaders and a high contrast mode. A proposal for this project should contain a nearly complete checklist of nteract's features to be tested and a clear demonstration of the WCAG details that must be holistically understood during the Summer coding period. 
 
-In addition to a written proposal, an applicant must create a realistic and thorough timeline for how accessibility-related shortcomings will be discovered and their corresponding fixes will be made. The timeline should  contain a realistic amount of time allotted for research into the small details of the various accessibility criteria, weekly blogging about work and research being done, and actual coding. This may also involve time dedicated to learning react, electron, and details of the Jupyter notebook.
+In addition to a written proposal, an applicant must create a realistic and thorough timeline for how accessibility-related shortcomings will be discovered and their corresponding fixes will be made. The timeline should  contain a realistic amount of time allotted for research into the small details of the various accessibility criteria, weekly blogging about work and research being done, and actual coding. This may also involve time dedicated to learning react, electron, and details of the Jupyter notebook. 
 
+Relevant issues:
+https://github.com/nteract/nteract/issues/852
