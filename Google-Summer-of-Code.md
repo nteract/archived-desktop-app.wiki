@@ -30,7 +30,8 @@ Please contact us before submitting your application to Google. Join our [slack]
 
 The following nteract members have expressed interest in mentoring for GSoC:
 
-- [jdetle](github.com/jdetle)
+- [jdetle](https://github.com/jdetle)
+- [rgbkrk](https://github.com/rgbkrk)
 
 # Am I experienced enough?
 
