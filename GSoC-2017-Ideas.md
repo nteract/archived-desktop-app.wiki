@@ -39,6 +39,15 @@ Note the live values in the right column of the variable completions.
 
 This work has been started in the past in [jupyter/jupyter_client#51](https://github.com/jupyter/jupyter_client/issues/51).
 
+### Expected skills
+General programming background is expected. Javascript knowledge is a benefit in a strong application, but not required.
+
+### Difficulty level
+Difficulty is subjective, but this is probably a medium to hard difficulty level project.
+
+### Available Mentors
+John Detlefs
+
 ---
 
 ## External Displays
@@ -60,6 +69,16 @@ Similar to sidecar, it would be desirable to have the ability to send the output
 A relatively new feature to the messaging specification is the `update_display` message that can be used to update a display existing in multiple output areas. Some work can be done in nteract can be done to pass the result of a cell execution to a remote display window. 
 
 This part of the project is meant to take approximately the second half of the summer coding period. A project proposal should contain relevant information for how to create the UI for creating a separate display window. Relevant info for learning how to implement this feature can be found here: https://github.com/nteract/nteract/pull/1162 and in the Electron API.
+
+
+### Expected skills
+General programming background is expected. Javascript knowledge is a benefit in a strong application, but not required.
+
+### Difficulty level
+Difficulty is subjective, but this is probably a medium difficulty level project with respect to programming background.
+
+### Available Mentors
+John Detlefs
 
 ---
 
@@ -88,6 +107,15 @@ In order to be deemed accessible, nteract must be:
 Absolute mastery and/or comprehensive knowledge of the WCAG standard is not expected from the proposal. The most pressing issues are likely making nteract accesible to the visually impaired by ensuring the efficacy of screenreaders and a high contrast mode. A proposal for this project should contain a nearly complete checklist of nteract's features to be tested and a clear demonstration of the WCAG details that must be holistically understood during the Summer coding period. 
 
 In addition to a written proposal, an applicant must create a realistic and thorough timeline for how accessibility-related shortcomings will be discovered and their corresponding fixes will be made. The timeline should  contain a realistic amount of time allotted for research into the small details of the various accessibility criteria, weekly blogging about work and research being done, and actual coding. This may also involve time dedicated to learning react, electron, and details of the Jupyter notebook. 
+
+### Expected skills
+A background in accessibility issues is a benefit but not required. Basic programming knowledge is expected, Javascript knowledge is not required. 
+
+### Difficulty level
+The difficulty with respect to this project lies in the organization and thoroughness to go through each aspect of the app. Solving bugs and making changes with respect to code will likely be medium difficulty. 
+
+### Available Mentors
+John Detlefs
 
 Relevant issues:
 https://github.com/nteract/nteract/issues/852
