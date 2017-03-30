@@ -82,6 +82,8 @@ The philosophy of nteract is to follow a merge-first strategy, so making contrib
 - Do you have any experience programming?
 - Do you have any exams during GSoC or plan a vacation during the summer?
 
+## Your application should include a week by week timeline of planned work
+
 ## How to estimate time needed for development
 
 To get a feeling for the code and get some experience with our code you can go and tackle some of our new-contributor-friendly issues. Do some research on the packages and ecosystem around the work you want to do. Take a pen and paper and draw out what you want to work on. Keep all of these thoughts in a notebook, it will come in handy! The more exhaustive your research is and the better you plan ahead, the easier it will be to judge how long a given task will take. Work almost inevitably takes longer than one would expect so always plan on being conservative in making time estimates.
