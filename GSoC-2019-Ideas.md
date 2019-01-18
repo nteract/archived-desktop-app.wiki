@@ -10,6 +10,8 @@
 
 ### Available Mentors
 
+* Kyle Kelley
+
 ## Integration Tests
 
 ### Motivation
