@@ -1,0 +1,18 @@
+# 1. Add support for sessions and sharing to nteract play app.
+<img width="1792" alt="Screen Shot 2020-01-16 at 5 46 45 PM" src="https://user-images.githubusercontent.com/1857993/72577588-35f24900-3888-11ea-9479-55732392bf01.png">
+## Task
+[nteract play](https://play.nteract.io/) is a web application that provides an interactive playground for users to run code samples against a Binder instance. We would like to add support for sessions and sharing to nteract play. When a user visits nteract play, a unique URL will be generated for their session. They can bookmark this URL, share it with colleagues, or use it in blog posts to return to a session with the same state.
+
+You can explore the source code for nteract play [at this repo](https://github.com/nteract/play).
+
+## Motivation
+
+Adding support for sessions and sharing will increase the "sticky" factor of the nteract play app, encouraging users to keep coming back to play and sharing it with their friends.
+
+## Skills Needed
+
+You should be experience with JavaScript and CSS. Familiar with React, Redux, and RxJS is a plus, but not required.
+
+## Mentors Available
+
+Safia Abdalla (@captainsafia)
