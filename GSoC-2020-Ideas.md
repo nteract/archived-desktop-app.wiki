@@ -14,8 +14,31 @@ Adding support for sessions and sharing will increase the "sticky" factor of the
 
 ## Skills Needed
 
-You should be experience with JavaScript and CSS. Familiar with React, Redux, and RxJS is a plus, but not required.
+You should be experience with JavaScript and CSS. Familiarity with React, Redux, and RxJS is a plus, but not required.
 
 ## Mentors Available
 
 Safia Abdalla (@captainsafia)
+
+# 2. Add support for automatic kernel discovery and installation.
+
+![Screenshot of no kernel error](https://cldup.com/zzgMOAgVXw.png)
+
+## Task
+
+The nteract desktop app is an [Electorn](https://electronjs.org/)-based application for Jupyter notebooks. Jupyter notebooks can execute code when they are connected to a kernel, an interactive process that understands how to execute user code. A Python Jupyter notebook will connect to a Python kernel. An R Jupyter notebook will connect to an R kernel. And so on.
+
+When a user opens a notebook but does not have the corresponding kernel installed on their machine, nteract will throw an error (see above). We would like to implement a feature that will automatically install the kernel on the user's machine and connect to it.
+
+## Motivation
+
+This feature will make it easier for first-time users to leverage the most of the nteract application and reduce the friction when using nteract with new notebooks.
+
+## Skills Needed
+
+You should be familiar with JavaScript and Python. 
+
+## Mentors Available
+
+Safia Abdalla (@captainsafia)
+
