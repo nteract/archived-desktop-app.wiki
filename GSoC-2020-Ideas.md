@@ -30,6 +30,8 @@ The nteract desktop app is an [Electorn](https://electronjs.org/)-based applicat
 
 When a user opens a notebook but does not have the corresponding kernel installed on their machine, nteract will throw an error (see above). We would like to implement a feature that will automatically install the kernel on the user's machine and connect to it.
 
+You can learn more about this project at [this issue](https://github.com/nteract/nteract/issues/1227).
+
 ## Motivation
 
 This feature will make it easier for first-time users to leverage the most of the nteract application and reduce the friction when using nteract with new notebooks.
