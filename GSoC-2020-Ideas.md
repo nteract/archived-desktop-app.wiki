@@ -44,3 +44,20 @@ You should be familiar with JavaScript and Python.
 
 Safia Abdalla (@captainsafia)
 
+# 2. Improve Data Explorer UI
+
+## Task
+
+Data Explorer has robust capabilities but its entire UI is pretty ugly and made from very basic components. This includes not just the core charting elements but the controls to switch between modes and the controls to switch between metrics and dimensions. The redesign could simply be cleaning it up and skinning it or be more ambitious and introduce drag-and-drop dimensions and metrics similar to Tableau.
+
+## Motivation
+
+A cleaner UI will make the Data Explorer much more attractive and intuitive for users.
+
+## Skills Needed
+
+Design systems (even just sketching UI elements and interactions would be helpful) and js/React if you want to actually write the UI.
+
+## Mentors Available
+
+Elijah Meeks (@emeeks)
