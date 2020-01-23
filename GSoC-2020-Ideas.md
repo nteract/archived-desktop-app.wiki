@@ -44,7 +44,7 @@ You should be familiar with JavaScript and Python.
 
 Safia Abdalla (@captainsafia)
 
-# 2. Improve Data Explorer UI
+# 3. Improve Data Explorer UI
 
 ## Task
 
@@ -61,3 +61,23 @@ Design systems (even just sketching UI elements and interactions would be helpfu
 ## Mentors Available
 
 Elijah Meeks (@emeeks)
+
+# 4. Build a python nteract-io package for handling the registered remote IO access patterns across nteract libraries.
+
+## Task
+
+The [papermill](https://papermill.readthedocs.io/en/latest/) project has an [iorw](https://github.com/nteract/papermill/blob/master/papermill/iorw.py) file which manages registering custom schemes and domains to specific read / write functions. This same functionality is desired in the [scrapbook](https://nteract-scrapbook.readthedocs.io/en/latest/) and [bookstore](https://bookstore.readthedocs.io/en/latest/) projects. Ideally we've have a place to register such endpoints and have it available to all python packages that consume such a register.
+
+A stretch goal would be to add async version of the io methods for use in bookstore and other future projects that want async designs.
+
+## Motivation
+
+A shared library will make code reuse higher across the nteract python projects as they mature.
+
+## Skills Needed
+
+Familiarity with Python and basic understanding of Python packaging.
+
+## Mentors Available
+
+Matthew Seal (@mseal)
