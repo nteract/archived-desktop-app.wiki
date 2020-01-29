@@ -81,3 +81,21 @@ Familiarity with Python and basic understanding of Python packaging.
 ## Mentors Available
 
 Matthew Seal (@mseal)
+
+# 5. Build a python unittest framework extension for testing code in notebooks.
+
+## Task
+
+Using [nbclient](http://nbclient.readthedocs.io/) build a pytest fixture library for setting up and executing unit-tests against notebooks. This would include a base capability for choosing cells to execute ahead of time, and for injecting code between cells to setup dummy test patterns. A wide range of extensions to the core concept could be designed to test other functionality once basics were built. This leaves a lot of opportunity for a motivated coder to explore and choose how they want to design the library.
+
+## Motivation
+
+A unittest framework for notebooks would be a huge help for the notebook community to make lasting code. Prior attempts at unittesting notebooks approached the problem in a very narrow fashion, or usually relied upon writing the tests inside the notebook. This approach would treat ipynb files as py files for testing purposes and fit more naturally into real world projects.
+
+## Skills Needed
+
+Familiarity with Python and Python's unittest / pytest libraries. Basic knowledge of how jupyter kernels work is a plus, but certainly not a requirement. 
+
+## Mentors Available
+
+Matthew Seal (@mseal)
