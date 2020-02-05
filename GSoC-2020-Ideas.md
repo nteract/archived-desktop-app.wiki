@@ -112,7 +112,7 @@ Expanding the ecosystem of content providers will make it easy for developers bu
 
 ## Skills Needed
 
-Familiar with JavaScript is required.
+Familiarity with JavaScript is required.
 
 ## Mentors Available
 
