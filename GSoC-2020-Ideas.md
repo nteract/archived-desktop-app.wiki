@@ -99,3 +99,21 @@ Familiarity with Python and Python's unittest / pytest libraries. Basic knowledg
 ## Mentors Available
 
 Matthew Seal (@mseal)
+
+# 6. Build an ecosystem of content providers for nteract-based applications.
+
+## Task
+
+Content providers are abstractions that implement a standardized interface and can be used to interface with a variety of content providers. Currently, nteract supports content providers for fetching and saving data from and to a Jupyter server API and the local file system. We would like to expand these ecosystem with providers for other backends, such as Dropbox, Amazon S3, Azure Storage, Google Storage, and more.
+
+## Motivation
+
+Expanding the ecosystem of content providers will make it easy for developers building nteract-based applications to allow their users to store their notebooks in a variety of locations. This will increase adoption for the nteract core SDK and user satisfaction.
+
+## Skills Needed
+
+Familiar with JavaScript is required.
+
+## Mentors Available
+
+Safia Abdalla (@captainsafia)
